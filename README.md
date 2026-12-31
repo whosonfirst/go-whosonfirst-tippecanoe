@@ -2,6 +2,10 @@
 
 Go package to produce tippecanoe-compatible input using the `whosonfirst/go-whosonfirst-iterwriter` and `whosonfirst/go-writer-featurecollection` packages.
 
+## Deprecation notice
+
+This package has been deprecated and will no longer be updated. Its functionality has been merged in to the [whosonfirst/go-whosonfirst](https://github.com/whosonfirst/go-whosonfirst) package.
+
 ## Documentation
 
 Documentation is incomplete at this time
